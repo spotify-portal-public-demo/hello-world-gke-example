@@ -1,0 +1,15 @@
+apiVersion: backstage.io/v1alpha1
+kind: Resource
+metadata:
+  name: hello-world-gke-test
+  description: "test"
+  tags:
+    - gcp
+    - gke
+  annotations:
+    backstage.io/techdocs-ref: dir:.
+    github.com/project-slug: spotify-portal-public-demo/hello-world-gke-example
+spec:
+  type: kubernetes
+  lifecycle: experimental
+  owner: "group:default/growth"
